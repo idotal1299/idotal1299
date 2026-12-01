@@ -2,7 +2,7 @@
 
 ## Hi, I'm Ido 👋
 
-I love technology and building software, and I love motorsport. At work I build backend automation in Python: tools that replace manual steps, and the layer that connects software to hardware over REST, WebSocket and serial.
+I love building software and motorsport. At work I build backend automation in Python: tools that replace manual steps, and the layer that connects software to hardware over REST, WebSocket and serial.
 
 🌐 **My site: [idotal1299.github.io](https://idotal1299.github.io)**
 
